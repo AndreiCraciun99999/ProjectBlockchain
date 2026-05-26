@@ -1,0 +1,1 @@
+C:\Users\Iulia\ Craciun\Desktop\Crowdfunding\blockchain-project\crowdfunding\target\debug\crowdfunding-meta.exe: C:\Users\Iulia\ Craciun\Desktop\Crowdfunding\blockchain-project\crowdfunding\meta\src\main.rs C:\Users\Iulia\ Craciun\Desktop\Crowdfunding\blockchain-project\crowdfunding\src\crowdfunding.rs

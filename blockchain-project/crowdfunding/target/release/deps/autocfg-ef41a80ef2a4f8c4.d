@@ -1,0 +1,10 @@
+\\?\C:\Users\Iulia Craciun\Desktop\Crowdfunding\blockchain-project\crowdfunding\target\release\deps\autocfg-ef41a80ef2a4f8c4.d: C:\Users\Iulia\ Craciun\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\autocfg-1.5.0\src\lib.rs C:\Users\Iulia\ Craciun\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\autocfg-1.5.0\src\error.rs C:\Users\Iulia\ Craciun\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\autocfg-1.5.0\src\rustc.rs C:\Users\Iulia\ Craciun\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\autocfg-1.5.0\src\version.rs
+
+\\?\C:\Users\Iulia Craciun\Desktop\Crowdfunding\blockchain-project\crowdfunding\target\release\deps\libautocfg-ef41a80ef2a4f8c4.rlib: C:\Users\Iulia\ Craciun\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\autocfg-1.5.0\src\lib.rs C:\Users\Iulia\ Craciun\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\autocfg-1.5.0\src\error.rs C:\Users\Iulia\ Craciun\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\autocfg-1.5.0\src\rustc.rs C:\Users\Iulia\ Craciun\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\autocfg-1.5.0\src\version.rs
+
+\\?\C:\Users\Iulia Craciun\Desktop\Crowdfunding\blockchain-project\crowdfunding\target\release\deps\libautocfg-ef41a80ef2a4f8c4.rmeta: C:\Users\Iulia\ Craciun\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\autocfg-1.5.0\src\lib.rs C:\Users\Iulia\ Craciun\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\autocfg-1.5.0\src\error.rs C:\Users\Iulia\ Craciun\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\autocfg-1.5.0\src\rustc.rs C:\Users\Iulia\ Craciun\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\autocfg-1.5.0\src\version.rs
+
+C:\Users\Iulia\ Craciun\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\autocfg-1.5.0\src\lib.rs:
+C:\Users\Iulia\ Craciun\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\autocfg-1.5.0\src\error.rs:
+C:\Users\Iulia\ Craciun\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\autocfg-1.5.0\src\rustc.rs:
+C:\Users\Iulia\ Craciun\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\autocfg-1.5.0\src\version.rs:

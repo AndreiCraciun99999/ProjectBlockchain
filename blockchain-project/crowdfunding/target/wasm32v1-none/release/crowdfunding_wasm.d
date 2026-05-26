@@ -1,0 +1,1 @@
+\\?\C:\Users\Iulia\ Craciun\Desktop\Crowdfunding\blockchain-project\crowdfunding\target\wasm32v1-none\release\crowdfunding_wasm.wasm: C:\Users\Iulia\ Craciun\Desktop\Crowdfunding\blockchain-project\crowdfunding\src\crowdfunding.rs C:\Users\Iulia\ Craciun\Desktop\Crowdfunding\blockchain-project\crowdfunding\wasm\src\lib.rs
